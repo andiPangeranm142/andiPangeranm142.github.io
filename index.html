@@ -38,14 +38,15 @@
   nav a { font-size: 14px; font-weight: 600; text-decoration: none; }
   nav a:hover { color: #E4572E; }
 
-  .hero { padding: 56px 0 8px; }
+  .hero { padding: 56px 0 8px; display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; }
+  .hero-photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; display: block; border: 2px solid #141414; box-shadow: 10px 10px 0 #E4572E; }
   .kicker {
     text-transform: uppercase; letter-spacing: 0.14em;
     font-size: 12px; font-weight: 600; color: #E4572E; margin-bottom: 20px;
   }
   .hero h1 {
     font-family: "Archivo", "Inter", sans-serif; font-weight: 900;
-    font-size: clamp(64px, 17vw, 128px); line-height: 0.9; letter-spacing: -0.02em;
+    font-size: clamp(40px, 7vw, 64px); line-height: 0.95; letter-spacing: -0.02em;
     text-transform: uppercase;
   }
   .role { font-family: "Archivo", "Inter", sans-serif; font-weight: 700; font-size: 22px; line-height: 1.3; margin-top: 28px; }
@@ -104,6 +105,10 @@
     footer { flex-direction: column; }
     nav a { font-size: 13px; }
   }
+  @media (max-width: 700px) {
+    .hero { grid-template-columns: 1fr; gap: 28px; }
+    .hero-photo { max-width: 280px; }
+  }
 </style>
 </head>
 <body>
@@ -118,6 +123,8 @@
 
 <main id="top">
   <section class="hero">
+    <img class="hero-photo" src="andi-pangeran-maulana.jpg" alt="Andi Pangeran Maulana">
+    <div>
     <p class="kicker">Personal profile and portfolio</p>
     <h1>Andi<br>Pangeran<br>Maulana</h1>
     <p class="role">Hackathon builder. AI agents, web3, fintech.</p>
@@ -127,6 +134,7 @@
       <a href="https://x.com/Aeronnnnnnn_" target="_blank" rel="noopener noreferrer">X</a>
       <a href="https://id.linkedin.com/in/super-aeron" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       <a href="https://instagram.com/kaelkasa" target="_blank" rel="noopener noreferrer">Instagram</a>
+    </div>
     </div>
   </section>
 
