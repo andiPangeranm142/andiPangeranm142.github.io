@@ -1,6 +1,6 @@
 # Andi Pangeran Maulana
 
-Personal page: name, study, and contact links only. Single self-contained
+Home page: name, study, and contact links. Menu switches to the portfolio page. Single self-contained
 HTML file, no build step.
 
 ## Live site
@@ -12,7 +12,8 @@ to the live site above.
 
 ## Contents
 
-- `site/index.html` - the whole site, deployed to Cloudflare Pages.
+- `site/index.html` - home and contact page.
+- `site/portfolio.html` - portfolio page, reached from the menu.
 - `site/andi-pangeran-maulana.jpg` - portrait.
 - `index.html` - redirect from github.io to the live site.
 
