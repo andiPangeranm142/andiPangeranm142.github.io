@@ -1,6 +1,6 @@
 # Andi Pangeran Maulana
 
-Personal profile and project portfolio. Built by hand, single self-contained
+Personal page: name, study, and contact links only. Single self-contained
 HTML file, no build step.
 
 ## Live site
@@ -9,8 +9,8 @@ https://andipangeranm142.github.io/
 
 ## Contents
 
-- `index.html` - the whole site: profile, 6 featured projects, 10 more
-  projects, contact links. No email anywhere by design.
+- `index.html` - the whole site.
+- `andi-pangeran-maulana.jpg` - portrait.
 
 ## Run locally
 
