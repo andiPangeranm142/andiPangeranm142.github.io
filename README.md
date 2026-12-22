@@ -5,22 +5,18 @@ HTML file, no build step.
 
 ## Live site
 
-https://andipangeranm142.github.io/
+https://andi-pangeran-maulana.pages.dev/
+
+GitHub is only the code repository. The old github.io address redirects
+to the live site above.
 
 ## Contents
 
-- `index.html` - the whole site.
-- `andi-pangeran-maulana.jpg` - portrait.
-
-## Run locally
-
-Open `index.html` in a browser, or serve the folder:
-
-```
-python3 -m http.server
-```
+- `site/index.html` - the whole site, deployed to Cloudflare Pages.
+- `site/andi-pangeran-maulana.jpg` - portrait.
+- `index.html` - redirect from github.io to the live site.
 
 ## Update
 
-Edit `index.html`, commit, push to `main`. GitHub Pages serves the new
-version within a minute or two.
+Edit `site/index.html`, deploy the `site` folder to Cloudflare Pages
+project `andi-pangeran-maulana`, commit, and push.
