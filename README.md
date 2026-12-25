@@ -1,8 +1,9 @@
 # Andi Pangeran Maulana
 
-Dark 3D personal page: glass orb, pendopo arch rings, orbit shards and particles
-(Three.js, MIT, in site/assets/three.js), contact links, and a portfolio page
-reached from the menu. No build step.
+Dark 3D personal page: pendopo corridor walk-in with receding arches, floating
+glass panels, reflective grid floor, shards and particles (Three.js, MIT, in
+site/assets/three.js), contact links, and a portfolio page reached from the
+menu. No build step.
 
 ## Live site
 
