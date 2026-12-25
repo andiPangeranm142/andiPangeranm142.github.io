@@ -24,3 +24,13 @@ to the live site above.
 
 Edit `site/index.html`, deploy the `site` folder to Cloudflare Pages
 project `andi-pangeran-maulana`, commit, and push.
+
+## Instagram profile site
+
+https://andi-pangeran-maulana-ig.pages.dev/
+
+Same site for the Instagram bio link. The only difference is the
+contact section: Instagram, GitHub, Telegram, and Discord only.
+Source lives in `site-ig/`, deployed to Cloudflare Pages project
+`andi-pangeran-maulana-ig`. Keep `site/` and `site-ig/` in sync
+except for the contact rows and the og:image host.
