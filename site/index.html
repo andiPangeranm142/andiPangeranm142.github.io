@@ -43,13 +43,22 @@
   <section class="section" id="contact">
     <div class="wrap">
       <p class="kicker reveal">02 / Field</p>
-      <div class="mosaic" style="margin-top:18px">
-        <button class="tile t1 reveal" type="button" data-accent="#58ee79" aria-pressed="true" aria-label="Accent 1"><span>◆</span></button>
-        <button class="tile t2 reveal" type="button" data-accent="#e7f8dd" aria-pressed="false" aria-label="Accent 2"><span>◆</span></button>
-        <button class="tile t3 reveal" type="button" data-accent="#18a856" aria-pressed="false" aria-label="Accent 3"><span>✦</span></button>
-        <button class="tile t4 reveal" type="button" data-accent="#9dffb0" aria-pressed="false" aria-label="Accent 4"><span>⬢</span></button>
-        <button class="tile t5 reveal" type="button" data-accent="#006236" aria-pressed="false" aria-label="Accent 5"><span>⬡</span></button>
-        <button class="tile t6 reveal" type="button" data-accent="#2fbf71" aria-pressed="false" aria-label="Accent 6"><span>☀</span></button>
+      <div class="field-grid reveal" role="group" aria-label="Choose a field">
+        <button class="field-card" type="button" data-field="agents" aria-pressed="true"><img src="assets/work/airlock.webp" alt="" loading="lazy"><span>AI Agents</span></button>
+        <button class="field-card" type="button" data-field="web3" aria-pressed="false"><img src="assets/work/fareline.webp" alt="" loading="lazy"><span>Web3</span></button>
+        <button class="field-card" type="button" data-field="security" aria-pressed="false"><img src="assets/work/sealedbureau.webp" alt="" loading="lazy"><span>Security</span></button>
+        <button class="field-card" type="button" data-field="product" aria-pressed="false"><img src="assets/work/unjam.webp" alt="" loading="lazy"><span>Product</span></button>
+        <button class="field-card" type="button" data-field="data" aria-pressed="false"><img src="assets/work/sightline.webp" alt="" loading="lazy"><span>Data</span></button>
+        <button class="field-card" type="button" data-field="motion" aria-pressed="false"><img src="assets/work/pulsefield.webp" alt="" loading="lazy"><span>Motion</span></button>
+      </div>
+      <div class="field-stage reveal" aria-live="polite">
+        <img id="field-img" src="assets/work/airlock.webp" alt="Airlock demo">
+        <div class="field-copy">
+          <h3 id="field-name">AI Agents</h3>
+          <p id="field-line">Agents that check before they act.</p>
+          <p class="field-builds" id="field-builds">Airlock · Tauway · Evidence Desk</p>
+          <a class="field-link" href="portfolio.html">Open portfolio ↗</a>
+        </div>
       </div>
       <p class="kicker reveal">03 / Reach</p>
       <h2 class="big reveal">Reach <em class="grad-em">me</em></h2>
