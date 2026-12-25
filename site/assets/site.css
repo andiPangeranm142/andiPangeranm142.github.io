@@ -186,3 +186,32 @@ body::before{background:radial-gradient(42% 34% at 78% 22%,rgba(var(--glow),.16)
 
 .role{color:var(--ink)}
 .chapter{color:color-mix(in srgb,var(--ink) 62%,transparent)}
+
+/* field tiles + stage: abstract liquid gradients, project images live in portfolio only */
+.field-card{isolation:isolate}
+.field-card::before{content:"";position:absolute;inset:-30%;z-index:0;filter:blur(18px);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.field-card:hover::before{transform:translate(6%,-6%) scale(1.12)}
+.field-card[data-field="agents"]{background:#010806}.field-card[data-field="agents"]::before{background:radial-gradient(45% 40% at 78% 18%,#58ee79,transparent 65%),radial-gradient(55% 50% at 12% 78%,#18a856,transparent 66%),radial-gradient(40% 36% at 55% 55%,#006236,transparent 70%)}
+.field-card[data-field="web3"]{background:#050914}.field-card[data-field="web3"]::before{background:radial-gradient(45% 40% at 80% 16%,#4da3ff,transparent 65%),radial-gradient(58% 52% at 10% 82%,#1a42ac,transparent 66%),radial-gradient(42% 38% at 55% 50%,#133495,transparent 70%)}
+.field-card[data-field="security"]{background:#0d0210}.field-card[data-field="security"]::before{background:radial-gradient(45% 40% at 80% 16%,#ff3860,transparent 65%),radial-gradient(58% 52% at 10% 82%,#902a69,transparent 66%),radial-gradient(42% 38% at 55% 50%,#2e1e91,transparent 70%)}
+.field-card[data-field="product"]{background:#0a0318}.field-card[data-field="product"]::before{background:radial-gradient(45% 40% at 80% 16%,#b429ff,transparent 65%),radial-gradient(58% 52% at 10% 82%,#4b1ad3,transparent 66%),radial-gradient(42% 38% at 55% 50%,#7e2986,transparent 70%)}
+.field-card[data-field="data"]{background:#020a14}.field-card[data-field="data"]::before{background:radial-gradient(45% 40% at 80% 16%,#22d3ee,transparent 65%),radial-gradient(58% 52% at 10% 82%,#2475c4,transparent 66%),radial-gradient(42% 38% at 55% 50%,#1a5cac,transparent 70%)}
+.field-card[data-field="motion"]{background:#12020d}.field-card[data-field="motion"]::before{background:radial-gradient(45% 40% at 80% 16%,#ff5c8a,transparent 65%),radial-gradient(58% 52% at 10% 82%,#a61446,transparent 66%),radial-gradient(42% 38% at 55% 50%,#7c0639,transparent 70%)}
+.field-card::after{z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.08) 30%,rgba(0,0,0,.72))}
+.field-glyph{position:absolute;z-index:2;top:14px;left:14px;width:34px;height:34px;color:#fff;filter:drop-shadow(0 4px 14px rgba(0,0,0,.55));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.field-glyph svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.field-card:hover .field-glyph,.field-card[aria-pressed="true"] .field-glyph{transform:translateY(-3px) scale(1.1)}
+.field-card>span:last-child{z-index:2}
+.field-stage{min-height:540px}
+.field-aurora{position:absolute;inset:0;overflow:hidden;background:radial-gradient(90% 70% at 82% 8%,rgba(var(--glow),.34),transparent 60%),radial-gradient(80% 65% at 8% 88%,rgba(var(--glow2),.42),transparent 62%),linear-gradient(180deg,var(--deep),var(--bg));transition:background .8s ease}
+.aurora-blob{position:absolute;border-radius:50%;filter:blur(46px);mix-blend-mode:screen;animation:auroraDrift 26s ease-in-out infinite alternate}
+.aurora-blob.b1{width:62%;aspect-ratio:1;right:-14%;top:-24%;background:rgba(var(--glow),.5)}
+.aurora-blob.b2{width:72%;aspect-ratio:1;left:-24%;bottom:-34%;background:rgba(var(--glow2),.55);animation-delay:-9s}
+.aurora-blob.b3{width:44%;aspect-ratio:1;left:34%;top:22%;background:rgba(var(--glow),.28);animation-delay:-17s}
+@keyframes auroraDrift{0%{transform:translate3d(0,0,0) scale(1)}100%{transform:translate3d(-7%,9%,0) scale(1.16)}}
+.aurora-horizon{position:absolute;left:-22%;right:-22%;bottom:-58%;aspect-ratio:2/1;border-radius:50%;border-top:2px solid rgba(var(--glow),.85);box-shadow:0 -18px 70px rgba(var(--glow),.55),inset 0 26px 70px rgba(var(--glow2),.4)}
+.field-stage-glyph{position:absolute;right:6%;top:7%;font-family:Fraunces,serif;font-size:clamp(120px,30vw,230px);line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(var(--glow),.65);text-shadow:0 0 60px rgba(var(--glow),.35);transition:opacity .4s}
+.field-stage.switching .field-aurora{opacity:.35}
+.field-aurora{transition:opacity .45s ease,background .8s ease}
+@media(min-width:760px){.field-stage{min-height:580px}}
+@media(prefers-reduced-motion:reduce){.aurora-blob{animation:none}}
