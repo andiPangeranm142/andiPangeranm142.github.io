@@ -43,11 +43,10 @@ if(!reduced){
     });
     p.addEventListener("pointerleave",function(){p.style.transform="";});
   });
-  var chips=document.querySelectorAll(".glass-chip"),portrait=document.querySelector(".portrait");
+  var chips=document.querySelectorAll(".hero-panel");
   window.addEventListener("pointermove",function(e){
     var x=e.clientX/window.innerWidth-.5,y=e.clientY/window.innerHeight-.5;
     chips.forEach(function(c,i){var d=(i+1)*9;c.style.transform="translate3d("+(x*d)+"px,"+(y*d)+"px,0) rotateY("+(x*8)+"deg) rotateX("+(-y*8)+"deg)";});
-    if(portrait)portrait.style.transform="translate3d("+(x*-14)+"px,"+(y*-8)+"px,0)";
   },{passive:true});
 }
 /* silk light ribbons canvas */

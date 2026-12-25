@@ -1,7 +1,7 @@
 # Andi Pangeran Maulana
 
-Dark editorial gallery: full-height portrait, silk light ribbons on canvas,
-floating glass chips, kinetic serif typography, contact links, and a
+Dark editorial gallery: kinetic serif typography, silk light ribbons on
+canvas, glass panels of selected work, contact links, and a
 portfolio page reached from the menu. Self-hosted Fraunces and Manrope
 (SIL OFL). No build step.
 
@@ -17,7 +17,7 @@ to the live site above.
 - `site/index.html` - home and contact page.
 - `site/portfolio.html` - portfolio page, reached from the menu.
 - `site/assets/` - shared CSS, script, and self-hosted fonts.
-- `site/andi-pangeran-maulana.jpg` - portrait.
+- `site/og-image.jpg` - social preview image, no portrait.
 - `index.html` - redirect from github.io to the live site.
 
 ## Update
