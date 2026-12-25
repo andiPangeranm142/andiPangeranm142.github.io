@@ -127,3 +127,14 @@ footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--line);display
 .kinetic span{animation:floaty 5s ease-in-out infinite}.kinetic span:nth-child(2){color:var(--coral);animation-delay:-1.6s}.kinetic span:nth-child(3){color:#c9a0ff;animation-delay:-3.2s}
 @keyframes floaty{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-18px) rotate(18deg)}}
 @media(min-width:900px){.hero-copy{left:6vw;right:6vw;bottom:36svh}.hero-panels{left:6vw;right:6vw;bottom:6svh;gap:18px}.hero-panel{aspect-ratio:16/7}}
+
+/* obsidian 3d gallery hero */
+#gl{position:absolute;inset:0;width:100%;height:100%;z-index:1;display:block;touch-action:pan-y;cursor:grab}
+#gl:active{cursor:grabbing}
+body.gl-on .hero-panels,body.gl-on .kinetic,body.gl-on .halo{display:none}
+.hero{background:#03050c}
+.hero::after{z-index:2;height:46%}
+.hero-copy{z-index:3;pointer-events:none}
+.hero-copy .kicker,.hero-copy .role{text-shadow:0 2px 22px rgba(0,0,0,.95)}
+.drag-hint{position:absolute;z-index:3;right:22px;top:96px;font-size:10px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:rgba(238,244,255,.55);writing-mode:vertical-rl}
+@media(max-width:640px){.hero-copy{bottom:9svh}.hero h1{font-size:clamp(54px,15.5vw,84px)}.role{max-width:26ch}.drag-hint{top:88px;right:16px}}
