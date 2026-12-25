@@ -1,7 +1,8 @@
 # Andi Pangeran Maulana
 
-Home page: name, study, and contact links. Menu switches to the portfolio page. Single self-contained
-HTML file, no build step.
+Dark 3D personal page: glass orb, pendopo arch rings, orbit shards and particles
+(Three.js, MIT, in site/assets/three.js), contact links, and a portfolio page
+reached from the menu. No build step.
 
 ## Live site
 
@@ -14,6 +15,7 @@ to the live site above.
 
 - `site/index.html` - home and contact page.
 - `site/portfolio.html` - portfolio page, reached from the menu.
+- `site/assets/` - shared CSS, scene script, and Three.js r160 (MIT).
 - `site/andi-pangeran-maulana.jpg` - portrait.
 - `index.html` - redirect from github.io to the live site.
 
